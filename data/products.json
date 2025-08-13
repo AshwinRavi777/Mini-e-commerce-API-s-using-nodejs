@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "price": 49.99,
+    "description": "Comfortable over-ear headphones with high-fidelity sound and long battery life.",
+    "ratings": "4.5",
+    "images": [
+      { "image": "https://example.com/images/headphones1.jpg" }
+    ],
+    "category": "Electronics",
+    "Seller": "AudioTech",
+    "Stock": 150,
+    "numOfReviews": "230",
+    "CreatedAt": "2025-08-01T10:15:30Z"
+  },
+  {
+    "name": "Stainless Steel Water Bottle",
+    "price": 15.99,
+    "description": "Insulated water bottle keeps drinks cold for 24 hours and hot for 12 hours.",
+    "ratings": "4.7",
+    "images": [
+      { "image": "https://example.com/images/bottle1.jpg" }
+    ],
+    "category": "Home & Kitchen",
+    "Seller": "EcoLife",
+    "Stock": 85,
+    "numOfReviews": "98",
+    "CreatedAt": "2025-07-25T08:45:00Z"
+  },
+  {
+    "name": "Gaming Mouse with RGB",
+    "price": 29.99,
+    "description": "High-precision gaming mouse with customizable buttons and RGB lighting.",
+    "ratings": "4.3",
+    "images": [
+      { "image": "https://example.com/images/mouse1.jpg" }
+    ],
+    "category": "Computers",
+    "Seller": "GameZone",
+    "Stock": 60,
+    "numOfReviews": "160",
+    "CreatedAt": "2025-08-03T12:20:45Z"
+  },
+  {
+    "name": "Organic Cotton T-Shirt",
+    "price": 22.00,
+    "description": "Soft, breathable, and sustainably made cotton t-shirt.",
+    "ratings": "4.8",
+    "images": [
+      { "image": "https://example.com/images/shirt1.jpg" }
+    ],
+    "category": "Fashion",
+    "Seller": "GreenWear",
+    "Stock": 200,
+    "numOfReviews": "340",
+    "CreatedAt": "2025-08-04T14:10:00Z"
+  },
+  {
+    "name": "Portable Phone Charger 10000mAh",
+    "price": 34.95,
+    "description": "Compact power bank for charging phones and tablets on the go.",
+    "ratings": "4.4",
+    "images": [
+      { "image": "https://example.com/images/charger1.jpg" }
+    ],
+    "category": "Electronics",
+    "Seller": "PowerMax",
+    "Stock": 120,
+    "numOfReviews": "215",
+    "CreatedAt": "2025-07-30T09:30:00Z"
+  },
+  {
+    "name": "Leather Journal Notebook",
+    "price": 18.50,
+    "description": "Handmade leather journal perfect for writing, sketching, or planning.",
+    "ratings": "4.9",
+    "images": [
+      { "image": "https://example.com/images/journal1.jpg" }
+    ],
+    "category": "Stationery",
+    "Seller": "WriteWell",
+    "Stock": 95,
+    "numOfReviews": "80",
+    "CreatedAt": "2025-08-05T11:00:00Z"
+  }
+]
